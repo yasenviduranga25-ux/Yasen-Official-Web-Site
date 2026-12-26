@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Engineering, programming, and technology projects by Viduranga."><title>My Projects | Viduranga</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="css/style.css"></head>
+<body class="inner-page">
+  <aside class="side-panel" id="side-panel">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">YV</span>
+      <span class="brand-name">VIDURANGA</span>
+    </a>
+    <div class="side-profile">
+      <img src="assets/images/sidebar-profile.jpg" alt="Profile photo — replace sidebar-profile.jpg">
+      <strong>Viduranga</strong>
+      <span>Engineering Undergraduate</span>
+      <small>University of Peradeniya</small>
+    </div>
+    <button class="sidebar-collapse" type="button" aria-label="Collapse sidebar"><i class="fa-solid fa-angles-left"></i></button>
+    <nav class="side-nav">
+      <a href="index.html#home"><i class="fa-solid fa-house"></i><span>Home</span></a>
+      <a href="about.html"><i class="fa-solid fa-user"></i><span>About Me</span></a>
+      <a class="active" href="projects.html"><i class="fa-solid fa-diagram-project"></i><span>My Projects</span></a>
+      <a href="certifications.html"><i class="fa-solid fa-award"></i><span>Certifications</span></a>
+    </nav>
+    <div class="side-social">
+      <a data-contact="email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a data-contact="facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a data-contact="linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a data-contact="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <button class="theme-toggle side-theme" type="button"><i class="fa-solid fa-moon"></i><span>Dark mode</span></button>
+  </aside>
+  <button class="mobile-side-open" type="button" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+  <main class="inner-content">
+    <section class="page-hero">
+      <span class="eyebrow">SELECTED WORK &amp; EXPERIMENTS</span>
+      <h1>My <em>projects.</em></h1>
+      <p>Projects that reflect what I'm learning, building, and exploring. 
+        Project information is retrieved from my public GitHub repositories.</p>
+      <a class="text-link" data-github-profile href="#" target="_blank" rel="noopener">Visit my GitHub profile <i class="fa-brands fa-github"></i></a>
+    </section>
+    <section class="section-wrap project-list-section" id="individual">
+      <div class="section-heading compact-heading">
+        <span class="eyebrow">01 / PERSONAL WORK</span>
+        <h2>Individual <em>projects.</em></h2>
+        <p>Projects planned, developed, or maintained independently.</p>
+      </div>
+      <div class="project-grid" id="individual-projects">
+        <div class="loading-state"><i class="fa-solid fa-circle-notch fa-spin"></i> Loading projects from GitHub…</div>
+      </div>
+    </section>
+    <section class="section-wrap project-list-section" id="group">
+      <div class="section-heading compact-heading">
+        <span class="eyebrow">02 / TEAMWORK</span>
+        <h2>Group <em>projects.</em></h2>
+        <p>Collaborative projects completed as part of a team or academic activity.</p>
+      </div>
+      <div class="project-grid" id="group-projects">
+        <div class="loading-state"><i class="fa-solid fa-circle-notch fa-spin"></i> Loading projects from GitHub…</div>
+      </div>
+    </section>
+    <footer class="inner-footer">© <span data-year></span> Viduranga · <a href="index.html">Return to home</a></footer>
+  </main>
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true"><article class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" type="button" aria-label="Close details"><i class="fa-solid fa-xmark"></i></button><span class="eyebrow" id="modal-category">PROJECT DETAILS</span><h2 id="modal-title">Project title</h2><div class="modal-meta" id="modal-meta"></div><div class="modal-body" id="modal-body"></div><div class="modal-actions" id="modal-actions"></div></article></div>
+  <script src="js/config.js"></script><script src="js/main.js"></script><script src="js/projects.js"></script>
+</body></html>

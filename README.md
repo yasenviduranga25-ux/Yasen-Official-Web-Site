@@ -1,69 +1,68 @@
-# Personal Portfolio Website
+# Viduranga — Personal Portfolio
 
-## Project Description
+A responsive multi-page portfolio website built with HTML, CSS, and vanilla JavaScript.
 
-This project is my **personal portfolio website**, developed to introduce myself, showcase my education, skills, projects, and interests, and provide a professional online presence.
+## Pages
+- `index.html` — home slideshow, about preview, project links, certification preview, footer
+- `about.html` — full About Me page
+- `projects.html` — GitHub-powered Individual and Group Projects
+- `certifications.html` — GitHub-folder-powered certificate gallery
 
-The website is currently **under development**. At this stage, I have implemented the initial HTML structure and basic content. I will continue developing the website by adding styling, interactive features, project information, and other improvements.
+## 1. Configure your details
+Open `js/config.js` and update:
+- `githubUsername`
+- `portfolioRepo` (the repository name containing this website)
+- email, Facebook, LinkedIn, and Instagram links
+- optionally the excluded repository list
 
-## Current Technologies
+The GitHub repository must be **public** for the automatic project/certificate loading to work without a personal access token. Never put a GitHub token or password in frontend JavaScript.
 
-* HTML5
-* CSS
+## 2. Add your photos
+Replace the sample image files in `assets/images/` with your own photos. Keep the same filenames, or update the corresponding paths in the HTML/CSS.
 
-## Planned Technologies
+Image names used:
+- `profile-home-1.jpg` through `profile-home-4.jpg`
+- `about-profile.jpg`
+- `sidebar-profile.jpg`
+- `hero-background-1.jpg` through `hero-background-4.jpg`
 
-* HTML5
-* CSS
-* JavaScript
+Use clear, professional photos. Use landscape images for the hero backgrounds and portrait images for your profile photos.
 
-## Planned Features
+## 3. Make GitHub projects appear automatically
+The site reads up to 100 public repositories owned by your configured GitHub username. It ignores forked repositories and repositories listed in `excludeRepositories`.
 
-* Personal introduction and About Me section
-* Education and academic background
-* Technical skills
-* Engineering and programming projects
-* Project details and documentation
-* Contact information
-* Links to professional platforms
-* Responsive design for different screen sizes
-* Interactive website elements
-* Improved visual design and animations
+For each project repository:
+1. Open the repository on GitHub.
+2. Add a `README.md` with the project title, overview, objectives, technologies/components, your role/contribution, process, outcome, and images/links if available.
+3. Open the repository's About/settings area and add one topic:
+   - `individual-project` for an individual project
+   - `group-project` for a group project
 
-## Current Progress
+Repositories without a category topic appear under the configured default category.
 
-The project is currently in the **early development stage**.
+The project details panel displays the README text and provides a link to the source repository. Keep project repositories public.
 
-### Completed
+## 4. Add certificates automatically
+Create a folder named `certifications` in the same repository as this portfolio. Upload PDF, PNG, JPG, JPEG, or WEBP certificates into that folder. The gallery checks that folder through the GitHub API and lists supported files automatically.
 
-* Initial website structure
-* Basic HTML pages/content
-* Initial About Me content
+Use clear filenames, for example:
+- `Cisco-Introduction-to-Cybersecurity.pdf`
+- `Cisco-Networking-Basics.pdf`
 
-### In Progress
+After you commit and push new files to GitHub, refresh the website. GitHub Pages may take a short time to publish updates.
 
-* Website layout and design
-* CSS styling
-* Project showcase
-* Navigation system
+## 5. Preview locally
+You can open `index.html` directly for basic layout testing. For reliable fetch/API behaviour, run a local development server from this folder, for example with the VS Code Live Server extension.
 
-### Future Improvements
+## 6. Publish free with GitHub Pages
+1. Push this folder to a public GitHub repository.
+2. Open repository **Settings → Pages**.
+3. Under Build and deployment, select **Deploy from a branch**.
+4. Select branch `main` and folder `/ (root)`, then Save.
+5. Wait for the Pages URL to become available.
 
-* JavaScript functionality
-* Responsive design
-* Animations and interactive elements
-* Improved user interface
-* Additional projects and achievements
-* Deployment to a public web hosting platform
-
-## Purpose
-
-The main purpose of this project is to develop a professional online portfolio while improving my skills in **web development, programming, and technical communication**.
-
-The website will continue to evolve as I learn new technologies and complete more academic and personal projects.
-
-## Project Status
-
-**🚧 Work in Progress**
-
-This project is actively being developed and updated.
+## Notes
+- The site uses Font Awesome and Google Fonts CDNs, so those need an internet connection.
+- GitHub's unauthenticated API has rate limits. A small personal portfolio should normally be fine, but avoid excessive refresh requests.
+- The browser cannot read arbitrary folders on your computer after deployment. Upload certificates to the configured GitHub folder instead.
+- The GitHub API is public data only. Do not add private repositories or confidential information.

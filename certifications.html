@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Certifications and learning achievements of Viduranga."><title>Certifications | Viduranga</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="css/style.css"></head>
+<body class="inner-page">
+  <aside class="side-panel" id="side-panel">
+    <a class="brand" href="index.html"><span class="brand-mark">YV</span><span class="brand-name">VIDURANGA</span></a>
+    <div class="side-profile"><img src="assets/images/sidebar-profile.jpg" alt="Profile photo — replace sidebar-profile.jpg"><strong>Viduranga</strong><span>Engineering Undergraduate</span><small>University of Peradeniya</small></div>
+    <button class="sidebar-collapse" type="button" aria-label="Collapse sidebar"><i class="fa-solid fa-angles-left"></i></button>
+    <nav class="side-nav"><a href="index.html#home"><i class="fa-solid fa-house"></i><span>Home</span></a><a href="about.html"><i class="fa-solid fa-user"></i><span>About Me</span></a><a href="projects.html"><i class="fa-solid fa-diagram-project"></i><span>My Projects</span></a><a class="active" href="certifications.html"><i class="fa-solid fa-award"></i><span>Certifications</span></a></nav>
+    <div class="side-social"><a data-contact="email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a><a data-contact="facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a data-contact="linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a data-contact="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></div>
+    <button class="theme-toggle side-theme" type="button"><i class="fa-solid fa-moon"></i><span>Dark mode</span></button>
+  </aside>
+  <button class="mobile-side-open" type="button" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+  <main class="inner-content">
+    <section class="page-hero">
+      <span class="eyebrow">COURSES &amp; ACHIEVEMENTS</span>
+      <h1>My <em>certifications.</em></h1>
+      <p>A record of courses, training, and learning milestones.</p>
+    </section>
+    <section id="certifications" class="certifications-section">
+        <!-- Certification Tabs -->
+        <div class="certification-tabs">
+            <button class="cert-tab active" data-tab="certificates"><i class="fa-solid fa-certificate"></i>Certificates</button>
+            <button class="cert-tab" data-tab="badges"><i class="fa-solid fa-award"></i>Badges</button>
+            <button class="cert-tab" data-tab="skills"><i class="fa-solid fa-brain"></i>Skills</button>
+        </div>
+        <!-- CERTIFICATES TAB -->
+        <div class="cert-content active" id="certificates">
+            <div class="certificate-grid" id="certificate-grid">
+                <div class="loading-state">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                    <p>Loading certificates...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BADGES TAB -->
+        <div class="cert-content" id="badges">
+            <div class="credential-grid" id="badge-grid">
+                <div class="loading-state">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                    <p>Loading digital badges...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SKILLS TAB -->
+        <div class="cert-content" id="skills">
+            <div class="credential-grid" id="skill-grid">
+                <div class="loading-state">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                    <p>Loading skills...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="inner-footer">© <span data-year></span> Viduranga · <a href="index.html">Return to home</a></footer>
+  </main>
+  <div class="modal-backdrop" id="certificate-modal" aria-hidden="true"><article class="detail-modal certificate-modal" role="dialog" aria-modal="true" aria-labelledby="certificate-modal-title"><button class="modal-close" type="button" aria-label="Close certificate"><i class="fa-solid fa-xmark"></i></button><span class="eyebrow">CERTIFICATE PREVIEW</span><h2 id="certificate-modal-title">Certificate</h2><div class="certificate-viewer" id="certificate-viewer"></div><div class="modal-actions" id="certificate-actions"></div></article></div>
+  <div class="modal-backdrop" id="credential-modal" aria-hidden="true">
+    <article class="detail-modal credential-detail-modal" role="dialog" aria-modal="true" aria-labelledby="credential-modal-title">
+      <button class="modal-close" type="button" aria-label="Close details"><i class="fa-solid fa-xmark"></i></button>
+      <span class="eyebrow" id="credential-modal-eyebrow">CREDENTIAL DETAILS</span>
+      <h2 id="credential-modal-title">Details</h2>
+      <div class="credential-modal-content" id="credential-modal-content"></div>
+      <div class="modal-actions" id="credential-modal-actions"></div>
+    </article>
+  </div>
+  <script src="js/config.js"></script><script src="js/main.js"></script><script src="js/certifications.js"></script>
+</body></html>

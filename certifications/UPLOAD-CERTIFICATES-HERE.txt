@@ -1,0 +1,1 @@
+Upload your PDF or image certificates to this folder in your GitHub portfolio repository.
