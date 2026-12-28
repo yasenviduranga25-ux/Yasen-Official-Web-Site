@@ -7,11 +7,11 @@ window.PORTFOLIO_CONFIG = {
   university: "University of Peradeniya",
   githubUsername: "yasenviduranga25-ux",
   // Put the name of the repository that contains this website.
-  portfolioRepo: "YOUR-PORTFOLIO-REPOSITORY",
+  portfolioRepo: "Yasen-Official-Web-Site",
   // Add topic "individual-project" or "group-project" to each project repository on GitHub.
   // Repositories without either topic are shown under Individual Projects by default.
   defaultProjectCategory: "individual",
-  excludeRepositories: ["YOUR-PORTFOLIO-REPOSITORY"],
+  excludeRepositories: ["Certificates"],
   // Certificates must be uploaded into this folder in the portfolio repository.
   certificatesFolder: "certifications",
   certificatesRepo: "Certificates",
