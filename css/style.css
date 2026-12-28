@@ -160,9 +160,6 @@ p{
     height:38px;
     display:grid;
     place-items:center;
-    border:1px solid var(--accent);
-    color:var(--accent);
-    font:800 1.1rem Manrope,sans-serif;
     border-radius:11px
 }
 
