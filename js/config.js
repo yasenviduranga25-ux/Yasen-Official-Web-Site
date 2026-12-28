@@ -13,7 +13,7 @@ window.PORTFOLIO_CONFIG = {
   defaultProjectCategory: "individual",
   excludeRepositories: ["Certificates"],
   // Certificates must be uploaded into this folder in the portfolio repository.
-  certificatesFolder: "certifications",
+  certificatesFolder: "certificates",
   certificatesRepo: "Certificates",
   certificatesBranch: "main",
   certificatesFolder: "Certificates",
